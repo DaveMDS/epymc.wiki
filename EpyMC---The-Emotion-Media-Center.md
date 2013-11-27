@@ -9,7 +9,9 @@ EpyMC is a Media Center application written in python that use the Enlightenemnt
 - Thanks to the use of the EFL the application can run on different graphic backend, usually the super-fast software engine or the OpenGL/ES engine.
 - The UI is fully scalable and the scale can be changed in config.
 
-TODO 4 images
+[[img/emc_01.png]] . [[img/emc_02.png]]
+[[img/emc_03.png]] . [[img/emc_04.png]]
+
 
 ### Movie Module
 The movie module let you browse (and play, of course) your film collection and thanks to the integration with themoviedb.org API is able to retrieve lots of information about you media, such as infos, posters, fanarts, cast and others...
@@ -18,7 +20,11 @@ The movie module let you browse (and play, of course) your film collection and t
 - You can choose your preferred poster/fanart for a given film from all the image available on the online db.
 - Movie info download can occur automatically on background or on-demand by the user.
 
-TODO 4 images
+[[img/emc_05.png]] . [[img/emc_06.png]]
+[[img/emc_07.png]] . [[img/emc_08.png]]
+[[img/emc_09.png]]
+
+
 
 ### TvShow Module
 The tvshows module is similar to the movie one but it retrieve your media information from thetvdb.com online database. It will fetch from the internet all the info about your series
@@ -34,7 +40,8 @@ The tvshows module is similar to the movie one but it retrieve your media inform
 - Parse of history.dat files to show super accurate game informations
 - It's the fastest M.A.M.E. frontend I know about :)
 
-TODO 4 images
+[[img/emc_20.png]] . [[img/emc_21.png]]
+[[img/emc_22.png]] . [[img/emc_23.png]]
 
 ### Online Channels Module
 This module is able to "scrape" informations and videos from various video site aound the net. The functional model is quite the same as the one used in XBMC: every channel is a python script that get fired (in a separate thread) every time you request a new page. This way the application never hangs for network problems and porting channels from the XBMC scripts is really easy.
@@ -44,7 +51,9 @@ Available channels:
 - Zapiks Extreme Videos
 - ...plus a secret one
 
-TODO 4 images
+
+[[img/emc_30.png]] . [[img/emc_31.png]]
+[[img/emc_32.png]] . [[img/emc_33.png]]
 
 ### Music Module
 The music module is still in a development stage, it use the mutagen library that is only available for python2, thus if you are using pyton3 this module will not work.
