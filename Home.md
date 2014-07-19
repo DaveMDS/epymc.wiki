@@ -11,3 +11,5 @@ The Emotion Media Center
 - All the application is written in the **python** language to speedup the development and to make the application highly **portable**, the same codebase should work (without recompile and friends) on every platform where the efl are supported.
 - Thanks to the use of the EFL the application can run on different graphic backend, usually the super-fast software engine or the OpenGL/ES engine.
 - The UI is **fully scalable** and the scale can be changed from the config section.
+
+![](https://github.com/DaveMDS/epymc/blob/master/doc/ss/emc_08.png)
