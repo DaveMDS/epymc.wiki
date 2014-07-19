@@ -7,9 +7,10 @@ Requirements:
 - python-mutagen, only available in py2 (for mp3 metadata extraction)
 - python-bs4 for the Online Channels module
 
-To install epymc on your system just run (as root):
+To install epymc on your system just run:
 ```
-python setup.py install
+python setup.py build
+(sudo) python setup.py install
 ```
 
 this will install in the default python directory for your distribution, you can change that by providing '--prefix=' param to the install command. 
