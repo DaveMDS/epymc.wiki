@@ -4,6 +4,7 @@
   * [Music](https://github.com/DaveMDS/epymc/wiki/Music)
   * [Movies](https://github.com/DaveMDS/epymc/wiki/Movies)
   * [TvShows](https://github.com/DaveMDS/epymc/wiki/TvShows)
+  * [Online Channels](https://github.com/DaveMDS/epymc/wiki/OnlineChannels)
   * [Mame](https://github.com/DaveMDS/epymc/wiki/Mame)
 * Controls
   * [Keyboard](https://github.com/DaveMDS/epymc/wiki/Keyboard)
