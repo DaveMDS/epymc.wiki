@@ -9,4 +9,5 @@
 * Controls
   * [Keyboard](https://github.com/DaveMDS/epymc/wiki/Keyboard)
   * [Remote](https://github.com/DaveMDS/epymc/wiki/Remote)
+  * [Joystick](https://github.com/DaveMDS/epymc/wiki/Joystick)
   * [Mouse](https://github.com/DaveMDS/epymc/wiki/Mouse)
