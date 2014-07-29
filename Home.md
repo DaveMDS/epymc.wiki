@@ -13,3 +13,9 @@ The Emotion Media Center
 - Thanks to the use of the EFL the application can run on different graphic backend, usually the super-fast software engine or the OpenGL/ES engine.
 - Fully **translatable**, atm comes with English and Italian translation
 - The UI is **fully scalable** and the scale can be changed from the config section.
+
+## Todo ##
+
+- Handle remote url (like smb:// and so on)... just by mounting remote stuff?
+- Photo Module (low-priority)
+
