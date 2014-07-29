@@ -11,3 +11,4 @@
   * [Remote](https://github.com/DaveMDS/epymc/wiki/Remote)
   * [Joystick](https://github.com/DaveMDS/epymc/wiki/Joystick)
   * [Mouse](https://github.com/DaveMDS/epymc/wiki/Mouse)
+* [Translations](https://github.com/DaveMDS/epymc/wiki/Translations)
