@@ -1,5 +1,7 @@
 * [Home](https://github.com/DaveMDS/epymc/wiki)
 * [Getting started](https://github.com/DaveMDS/epymc/wiki/Getting-started)
+* [Screenshots](https://github.com/DaveMDS/epymc/wiki/Screenshots)
+* [Screencasts](https://github.com/DaveMDS/epymc/wiki/Screencasts)
 * Modules
   * [Music](https://github.com/DaveMDS/epymc/wiki/Music)
   * [Movies](https://github.com/DaveMDS/epymc/wiki/Movies)
