@@ -8,4 +8,4 @@
 [![video](https://github.com/DaveMDS/epymc/blob/master/doc/ss/videothumb_03.jpg)](http://www.youtube.com/watch?v=tPeYTfe5j0k)
 
 ### Online Channels ###
-[![video](https://github.com/DaveMDS/epymc/blob/master/doc/ss/videothumb_04.jpg)](http://www.youtube.com/watch?v=bjhOs-Q5Js)
+[![video](https://github.com/DaveMDS/epymc/blob/master/doc/ss/videothumb_04.jpg)](http://www.youtube.com/watch?v=abjhOs-Q5Js)
