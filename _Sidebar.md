@@ -12,5 +12,6 @@
   * [Keyboard](https://github.com/DaveMDS/epymc/wiki/Keyboard)
   * [Remote](https://github.com/DaveMDS/epymc/wiki/Remote)
   * [Joystick](https://github.com/DaveMDS/epymc/wiki/Joystick)
+  * [MPRIS2](https://github.com/DaveMDS/epymc/wiki/MPRIS2)
   * [Mouse](https://github.com/DaveMDS/epymc/wiki/Mouse)
 * [Translations](https://github.com/DaveMDS/epymc/wiki/Translations)
