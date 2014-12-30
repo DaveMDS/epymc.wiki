@@ -7,7 +7,7 @@ LANG=en epymc (change en to the language you like)
 ### Add a new language ###
 To add a new language to **EpyMC** just add it's code (ex: "it" or "en") to the `LINGUAS` file present in the `data/locale` folder of the sources and run:
 ```
-python setup.py build_i18n
+python setup.py update_po
 ```
 to generate the new empty po file under `data/locale/your_code.po`
 
