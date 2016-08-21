@@ -4,21 +4,22 @@ Stable releases can be found on the [Releases](https://github.com/DaveMDS/epymc/
 ## Install ##
 
 Requirements:
-- A recent version of EFL, Elementary and Python-efl ([download](http://enlightenment.org/p.php?p=download))
-- python-mutagen for mp3 metadata extraction (only available for python2.X)
-- python-bs4 for the Online Channels module
+- Python >= 3.2
+- Python-EFL >= 1.18.0 ([download](https://www.enlightenment.org/download))
+- python3-mutagen for the Music module
+- python3-bs4 for the Online Channels module
+- python3-pil for the Photos module
 
 To install epymc on your system just run:
 ```
-python setup.py build
-(sudo) python setup.py install
+(sudo) python3 setup.py install
 ```
 
 this will install in the default python directory for your distribution, you can change that by providing '--prefix=' param to the install command. 
 
-To uninstall you can try (as root):
+To uninstall run:
 ```
-python setup.py uninstall
+(sudo) python3 setup.py uninstall
 ```
 
 ## Usage ##
