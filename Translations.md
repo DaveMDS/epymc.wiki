@@ -1,6 +1,6 @@
 **EpyMC** use the standard **gettext** way for handling translations, it will use your system language by default, to force the usage of a different language you can run epymc in this way:
 ```
-LANG=en epymc (change en to the language you like)
+LANG=en_US epymc (change en_US to the language you like)
 ```
 
 
