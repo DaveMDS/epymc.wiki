@@ -7,7 +7,7 @@ Requirements:
 - Python >= 3.2
 - Python-EFL >= 1.18.0 ([download](https://www.enlightenment.org/download))
 - python3-mutagen for the Music module
-- python3-bs4 for the Online Channels module
+- python3-bs4 + python3-lxml for the Online Channels module
 - python3-pil for the Photos module
 
 To install epymc on your system just run:
