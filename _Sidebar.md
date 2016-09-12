@@ -7,6 +7,7 @@
   * [Movies](https://github.com/DaveMDS/epymc/wiki/Movies)
   * [TvShows](https://github.com/DaveMDS/epymc/wiki/TvShows)
   * [Online Channels](https://github.com/DaveMDS/epymc/wiki/OnlineChannels)
+  * [Photos](https://github.com/DaveMDS/epymc/wiki/Photos)
   * [Mame](https://github.com/DaveMDS/epymc/wiki/Mame)
 * Controls
   * [Keyboard](https://github.com/DaveMDS/epymc/wiki/Keyboard)
