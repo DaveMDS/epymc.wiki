@@ -14,3 +14,6 @@ Once your library is built just browse it and enjoy your music. Remember that th
 ![](https://github.com/DaveMDS/epymc/blob/master/doc/ss/emc_01.jpg)
 ![](https://github.com/DaveMDS/epymc/blob/master/doc/ss/emc_music_01.jpg)
 ![](https://github.com/DaveMDS/epymc/blob/master/doc/ss/emc_music_02.jpg)
+![](https://github.com/DaveMDS/epymc/blob/master/doc/ss/emc_music_03.jpg)
+![](https://github.com/DaveMDS/epymc/blob/master/doc/ss/emc_music_04.jpg)
+![](https://github.com/DaveMDS/epymc/blob/master/doc/ss/emc_music_05.jpg)
