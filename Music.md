@@ -3,8 +3,6 @@
 ## Intro ##
 The **music** module let you browse (by artists, albums and songs) and play your music collection. It use the songs metadata (id3) to build it's own database and manage a queue of songs to play, called the 'OnAir' playlist.
 
-**NOTE:** This module use the [mutagen](https://bitbucket.org/lazka/mutagen) library that is only available for python2, thus if you are using pyton3 this module will not work.
-
 ## Usage ##
 First thing to do is to point the module to your **music folder**, you can use the `Manage sources` item to add/remove folders that will be scanned for music files.
 
