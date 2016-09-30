@@ -3,7 +3,7 @@
 ## Usage ##
 EpyMC read your remote using the lirc daemon socket, usually `/var/run/lirc/lircd`.
 Lircd must be running and you must have a working lircd.conf file.
-Once lirc is up and running you can bind your buttons to the epymc events just using the config > remote section in the program.
+Once lirc is up and running you can bind your buttons to the epymc events just using the `Configuration > Remote` section in the program.
 
 Usefull list of premade lird.conf files for many remote can be found at [the lirc site](http://lirc.sourceforge.net/remotes/) and also at [lircconfig](http://lircconfig.commandir.com/lircd.conf/).
 
