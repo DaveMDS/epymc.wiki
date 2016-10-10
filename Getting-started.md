@@ -6,6 +6,8 @@ Stable releases can be found on the [Releases](https://github.com/DaveMDS/epymc/
 Requirements:
 - Python >= 3.2
 - Python-EFL >= 1.18.0 ([download](https://www.enlightenment.org/download))
+- python3-pyudev
+- udisks2 to mount storage devices
 - python3-mutagen for the Music module
 - python3-bs4 + python3-lxml for the Online Channels module
 - python3-pil for the Photos module
