@@ -7,6 +7,7 @@ Requirements:
 - Python >= 3.2
 - Python-EFL >= 1.18.0 ([download](https://www.enlightenment.org/download))
 - python3-pyudev
+- python3-dbus
 - udisks2 to mount storage devices
 - python3-libdiscid (or python3-discid)
 - python3-mutagen for the Music module
