@@ -5,14 +5,14 @@ Stable releases can be found on the [Releases](https://github.com/DaveMDS/epymc/
 
 Requirements:
 - Python >= 3.2
-- Python-EFL >= 1.18.0 ([download](https://www.enlightenment.org/download))
+- Python-EFL >= 1.20.0 ([download](https://www.enlightenment.org/download))
 - python3-pyudev
 - python3-dbus
 - udisks2 to mount storage devices
-- python3-libdiscid (or python3-discid)
+- python3-discid (or libdiscid)
 - python3-mutagen for the Music module
-- python3-bs4 + python3-lxml for the Online Channels module
-- python3-pil for the Photos module
+- python3-bs4 (or beautifulsoup4) + python3-lxml for the Online Channels module
+- python3-pillow (or pil) for the Photos module
 
 To install epymc on your system just run:
 ```
