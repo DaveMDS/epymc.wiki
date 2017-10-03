@@ -4,7 +4,7 @@ Stable releases can be found on the [Releases](https://github.com/DaveMDS/epymc/
 ## Install ##
 
 Requirements:
-- Python >= 3.2
+- Python >= 3.4
 - Python-EFL >= 1.20.0 ([download](https://www.enlightenment.org/download))
 - python3-pyudev
 - python3-dbus
